@@ -10,7 +10,7 @@ The MCP path on a deployment is `/mcp`. Registry metadata is in `server.json` (`
 
 ## Hosted server
 
-- MCP server URL: `https://claim-continuity2.vercel.app/mcp` (Streamable HTTP, OAuth sign-in)
+- MCP server URL: `https://claim.ouroborosapps.com/mcp` (Streamable HTTP, OAuth sign-in)
 - Docs: https://ouroborosapps.com/docs/claim
 - Status: early access. Paste the URL into Claude, Cursor, Grok, or ChatGPT developer mode.
 - Registry name: `io.github.LAHutchins91/claim`
