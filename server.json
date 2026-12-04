@@ -3,7 +3,7 @@
   "name": "io.github.LAHutchins91/claim",
   "title": "Claim by Ouroboros Apps",
   "description": "Approved brand claims, offers, proof, and banned phrases for AI-written marketing copy",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://ouroborosapps.com/docs/claim",
   "repository": {
     "url": "https://github.com/LAHutchins91/claim-mcp",
@@ -11,14 +11,14 @@
   },
   "icons": [
     {
-      "src": "https://claim-continuity2.vercel.app/logo.jpg",
+      "src": "https://claim.ouroborosapps.com/logo.jpg",
       "mimeType": "image/jpeg"
     }
   ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://claim-continuity2.vercel.app/mcp"
+      "url": "https://claim.ouroborosapps.com/mcp"
     }
   ]
 }
